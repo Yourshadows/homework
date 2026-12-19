@@ -22,7 +22,6 @@ def make_data():
 
 
 def bubble_sort(a):
-    "Наивная версия. Возвращает новую копию и счётчики сравнений/обменов."
     result = a.copy()
     n = len(result)
     cmp_count = swap_count = 0
@@ -36,7 +35,6 @@ def bubble_sort(a):
 
 
 def bubble_sort_early_exit(a):
-    "Базовый пузырёк с завершением после прохода без обменов."
     result = a.copy()
     n = len(result)
     cmp_count = swap_count = 0
@@ -54,7 +52,6 @@ def bubble_sort_early_exit(a):
 
 
 def bubble_sort_last_swap(a):
-    "После прохода продолжает только до позиции последнего обмена."
     result = a.copy()
     n = len(result)
     cmp_count = swap_count = 0
